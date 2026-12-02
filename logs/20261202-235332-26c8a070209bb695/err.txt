@@ -1,0 +1,35 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-710jax7b\main.py", line 9, in <module>
+    if tong == x:
+NameError: name 'tong' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-l_nh2fn3\main.py", line 9, in <module>
+    if tong == x:
+NameError: name 'tong' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y1lbvj5v\main.py", line 9, in <module>
+    if tong == x:
+NameError: name 'tong' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4jq2c8wt\main.py", line 9, in <module>
+    if tong == x:
+NameError: name 'tong' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-a1tcxaqn\main.py", line 9, in <module>
+    if tong == x:
+NameError: name 'tong' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8dpwa00q\main.py", line 9, in <module>
+    if tong == x:
+NameError: name 'tong' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dvqvl3zy\main.py", line 9, in <module>
+    if tong == x:
+NameError: name 'tong' is not defined

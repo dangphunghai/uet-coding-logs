@@ -1,0 +1,35 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dqhwuv4m\main.py", line 8, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dqhwuv4m\main.py", line 5, in sum_of_digits
+    tong = tong + n[i]
+TypeError: 'int' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8ex8si46\main.py", line 8, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8ex8si46\main.py", line 5, in sum_of_digits
+    tong = tong + n[i]
+TypeError: 'int' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jy4olm0w\main.py", line 8, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jy4olm0w\main.py", line 5, in sum_of_digits
+    tong = tong + n[i]
+TypeError: 'int' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7yoy7jj3\main.py", line 8, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7yoy7jj3\main.py", line 5, in sum_of_digits
+    tong = tong + n[i]
+TypeError: 'int' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6h5y04pm\main.py", line 8, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6h5y04pm\main.py", line 5, in sum_of_digits
+    tong = tong + n[i]
+TypeError: 'int' object is not subscriptable

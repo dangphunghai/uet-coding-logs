@@ -1,0 +1,35 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dp8_npl_\main.py", line 9, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dp8_npl_\main.py", line 5, in sum_of_digits
+    tong = tong + s[i]
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qjsgj9s4\main.py", line 9, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qjsgj9s4\main.py", line 5, in sum_of_digits
+    tong = tong + s[i]
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sw3p51sd\main.py", line 9, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sw3p51sd\main.py", line 5, in sum_of_digits
+    tong = tong + s[i]
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gzp4r_tw\main.py", line 9, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gzp4r_tw\main.py", line 5, in sum_of_digits
+    tong = tong + s[i]
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r63peamg\main.py", line 9, in <module>
+    print(sum_of_digits(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r63peamg\main.py", line 5, in sum_of_digits
+    tong = tong + s[i]
+TypeError: unsupported operand type(s) for +: 'int' and 'str'

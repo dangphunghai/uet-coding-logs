@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wlzu49us\main.py", line 14
+    print is_perfect_number(x)
+          ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1caxs2_l\main.py", line 14
+    print is_perfect_number(x)
+          ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f_61vtl3\main.py", line 14
+    print is_perfect_number(x)
+          ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fnld7uth\main.py", line 14
+    print is_perfect_number(x)
+          ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3_8a0p45\main.py", line 14
+    print is_perfect_number(x)
+          ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-oi4hp78_\main.py", line 14
+    print is_perfect_number(x)
+          ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jttvh7f5\main.py", line 14
+    print is_perfect_number(x)
+          ^
+SyntaxError: invalid syntax

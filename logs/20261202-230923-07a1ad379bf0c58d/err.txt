@@ -28,3 +28,33 @@ IndentationError: expected an indented block
     if __name__ ==  "__main__":
     ^
 IndentationError: expected an indented block
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_i0wl2hm\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vwiy_5tw\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-smr8z9cn\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-841ej_ea\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lrmiz8el\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p8ehmypb\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
