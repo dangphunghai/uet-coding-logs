@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vjvnx_lf\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6yt21her\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-x9hcfz9w\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fxi16qh1\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3qhytyty\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-z4yehvj0\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nt3ww0x0\main.py", line 4
+    n = int(input())
+    ^
+IndentationError: expected an indented block
