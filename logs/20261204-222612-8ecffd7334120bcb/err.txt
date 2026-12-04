@@ -1,0 +1,14 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xlyc5s_8\main.py", line 20, in <module>
+    print(fib(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xlyc5s_8\main.py", line 14, in fib
+    return a0
+UnboundLocalError: local variable 'a0' referenced before assignment
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_m2tlizr\main.py", line 20, in <module>
+    print(fib(n))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_m2tlizr\main.py", line 16, in fib
+    return a1
+UnboundLocalError: local variable 'a1' referenced before assignment

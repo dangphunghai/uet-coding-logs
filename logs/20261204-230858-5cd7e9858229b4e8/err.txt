@@ -1,0 +1,36 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m_9t6uaw\main.py", line 4
+    for i in range(len(word)):
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0yn6kt0y\main.py", line 4
+    for i in range(len(word)):
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p0k4me41\main.py", line 4
+    for i in range(len(word)):
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xnz_k_as\main.py", line 4
+    for i in range(len(word)):
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lij1alnc\main.py", line 4
+    for i in range(len(word)):
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m4ja6_ea\main.py", line 4
+    for i in range(len(word)):
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2nxw_vav\main.py", line 4
+    for i in range(len(word)):
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_mo55vi4\main.py", line 4
+    for i in range(len(word)):
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ipp6a_ox\main.py", line 4
+    for i in range(len(word)):
+IndentationError: unexpected indent

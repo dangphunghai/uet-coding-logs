@@ -1,0 +1,24 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mg9n20e9\main.py", line 6
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i6lbqv3y\main.py", line 6
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y1qeys83\main.py", line 6
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t7aew1q_\main.py", line 6
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6cll9ob3\main.py", line 6
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uz7buv_9\main.py", line 6
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block

@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-byw7rua1\main.py", line 11
+    word = str(input())
+    ^
+IndentationError: expected an indented block
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4nepaq4o\main.py", line 11
+    word = str(input())
+    ^
+IndentationError: expected an indented block
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-eymu5bnw\main.py", line 11
+    word = str(input())
+    ^
+IndentationError: expected an indented block
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dc_4m_el\main.py", line 11
+    word = str(input())
+    ^
+IndentationError: expected an indented block
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ho8yvte4\main.py", line 11
+    word = str(input())
+    ^
+IndentationError: expected an indented block
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5o9s_oqo\main.py", line 11
+    word = str(input())
+    ^
+IndentationError: expected an indented block
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uqrujvzo\main.py", line 11
+    word = str(input())
+    ^
+IndentationError: expected an indented block
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f2asfyei\main.py", line 11
+    word = str(input())
+    ^
+IndentationError: expected an indented block
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0_1gwysv\main.py", line 11
+    word = str(input())
+    ^
+IndentationError: expected an indented block

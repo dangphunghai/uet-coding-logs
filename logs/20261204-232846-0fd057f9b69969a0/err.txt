@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qj13l0cz\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bwzdk6ml\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-18r32rja\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_5vds71y\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-trciiyju\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yr6h4xku\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rvf4jyqw\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m3nv02pd\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p_ost7rb\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bgmb3nsw\main.py", line 3
+    
+    ^
+IndentationError: expected an indented block

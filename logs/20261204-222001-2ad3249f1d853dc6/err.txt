@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cpbhw7by\main.py", line 2
+    fib(0) = 0
+    ^
+SyntaxError: cannot assign to function call
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-er1dd4lc\main.py", line 2
+    fib(0) = 0
+    ^
+SyntaxError: cannot assign to function call
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m4o925xy\main.py", line 2
+    fib(0) = 0
+    ^
+SyntaxError: cannot assign to function call
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-h74qwu1i\main.py", line 2
+    fib(0) = 0
+    ^
+SyntaxError: cannot assign to function call
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t7lzk5mk\main.py", line 2
+    fib(0) = 0
+    ^
+SyntaxError: cannot assign to function call
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4556p57v\main.py", line 2
+    fib(0) = 0
+    ^
+SyntaxError: cannot assign to function call
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-umx18xow\main.py", line 2
+    fib(0) = 0
+    ^
+SyntaxError: cannot assign to function call

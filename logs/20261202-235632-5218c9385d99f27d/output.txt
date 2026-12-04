@@ -40,3 +40,17 @@ False
 False
 === #21 ===
 True
+=== #22 ===
+False
+=== #23 ===
+True
+=== #24 ===
+True
+=== #25 ===
+False
+=== #26 ===
+False
+=== #27 ===
+False
+=== #28 ===
+True

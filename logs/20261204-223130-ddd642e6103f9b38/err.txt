@@ -1,0 +1,36 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-k15xvwzq\main.py", line 5
+    def uses_all(word: str, required: str) -> bool:
+IndentationError: expected an indented block
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c12kb8zj\main.py", line 5
+    def uses_all(word: str, required: str) -> bool:
+IndentationError: expected an indented block
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-w_j5e035\main.py", line 5
+    def uses_all(word: str, required: str) -> bool:
+IndentationError: expected an indented block
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ouz2qa3e\main.py", line 5
+    def uses_all(word: str, required: str) -> bool:
+IndentationError: expected an indented block
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-z7btg1hf\main.py", line 5
+    def uses_all(word: str, required: str) -> bool:
+IndentationError: expected an indented block
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-34qzbxp4\main.py", line 5
+    def uses_all(word: str, required: str) -> bool:
+IndentationError: expected an indented block
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qugxl60t\main.py", line 5
+    def uses_all(word: str, required: str) -> bool:
+IndentationError: expected an indented block
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d3mffqbo\main.py", line 5
+    def uses_all(word: str, required: str) -> bool:
+IndentationError: expected an indented block
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bj4s1rdg\main.py", line 5
+    def uses_all(word: str, required: str) -> bool:
+IndentationError: expected an indented block
