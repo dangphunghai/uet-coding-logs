@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dm49j5mf\main.py", line 6, in <module>
+    kq.append(a[i])
+TypeError: 'int' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pzq98i03\main.py", line 6, in <module>
+    kq.append(a[i])
+TypeError: 'int' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ghaov6kv\main.py", line 6, in <module>
+    kq.append(a[i])
+TypeError: 'int' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bg8msfua\main.py", line 6, in <module>
+    kq.append(a[i])
+TypeError: 'int' object is not subscriptable

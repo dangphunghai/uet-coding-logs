@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7_gkspm8\main.py", line 1, in <module>
+    n = dictionary(map(int,input().split()))
+NameError: name 'dictionary' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xnj88e18\main.py", line 1, in <module>
+    n = dictionary(map(int,input().split()))
+NameError: name 'dictionary' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jarr0rk0\main.py", line 1, in <module>
+    n = dictionary(map(int,input().split()))
+NameError: name 'dictionary' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7vpzuh9k\main.py", line 1, in <module>
+    n = dictionary(map(int,input().split()))
+NameError: name 'dictionary' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dysglh6g\main.py", line 1, in <module>
+    n = dictionary(map(int,input().split()))
+NameError: name 'dictionary' is not defined

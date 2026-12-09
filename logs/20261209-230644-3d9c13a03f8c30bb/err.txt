@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1ym098dl\main.py", line 2
+    len(a) = n
+    ^
+SyntaxError: cannot assign to function call
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fjgbdhft\main.py", line 2
+    len(a) = n
+    ^
+SyntaxError: cannot assign to function call
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-axuf4tmc\main.py", line 2
+    len(a) = n
+    ^
+SyntaxError: cannot assign to function call
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qb3cvhug\main.py", line 2
+    len(a) = n
+    ^
+SyntaxError: cannot assign to function call
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5n0wc8pv\main.py", line 2
+    len(a) = n
+    ^
+SyntaxError: cannot assign to function call

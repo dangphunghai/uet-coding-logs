@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9z3ljcuf\main.py", line 4, in <module>
+    dem[i] = dem[i].get(i,0) + 1
+KeyError: 1
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mxd7mwrd\main.py", line 4, in <module>
+    dem[i] = dem[i].get(i,0) + 1
+KeyError: 5
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-v1_9ocyy\main.py", line 4, in <module>
+    dem[i] = dem[i].get(i,0) + 1
+KeyError: 10
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r4ar2b4c\main.py", line 4, in <module>
+    dem[i] = dem[i].get(i,0) + 1
+KeyError: -1
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-__er4s30\main.py", line 4, in <module>
+    dem[i] = dem[i].get(i,0) + 1
+KeyError: 100

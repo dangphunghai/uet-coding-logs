@@ -1,0 +1,5 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4mmknp5d\main.py", line 4, in <module>
+    dau = n.pop(i-1)
+IndexError: pop index out of range

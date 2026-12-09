@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vmcmj497\main.py", line 5, in <module>
+    print(tuple(kq))
+NameError: name 'kq' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bqy2j0ie\main.py", line 5, in <module>
+    print(tuple(kq))
+NameError: name 'kq' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5lhfgztu\main.py", line 5, in <module>
+    print(tuple(kq))
+NameError: name 'kq' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-auqpvcl8\main.py", line 5, in <module>
+    print(tuple(kq))
+NameError: name 'kq' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uq1dolkh\main.py", line 5, in <module>
+    print(tuple(kq))
+NameError: name 'kq' is not defined

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3ucfnqtk\main.py", line 8
+    if so_lan > lan_max or so lan == lan_max and so < kq:
+                              ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8rw_edcj\main.py", line 8
+    if so_lan > lan_max or so lan == lan_max and so < kq:
+                              ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-impxxp6f\main.py", line 8
+    if so_lan > lan_max or so lan == lan_max and so < kq:
+                              ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4w9o7927\main.py", line 8
+    if so_lan > lan_max or so lan == lan_max and so < kq:
+                              ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-trjwqzkg\main.py", line 8
+    if so_lan > lan_max or so lan == lan_max and so < kq:
+                              ^
+SyntaxError: invalid syntax

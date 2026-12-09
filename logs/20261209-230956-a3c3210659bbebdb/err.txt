@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y856woxu\main.py", line 1, in <module>
+    a = list(map(input().split()))
+TypeError: map() must have at least two arguments.
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jjav2h4_\main.py", line 1, in <module>
+    a = list(map(input().split()))
+TypeError: map() must have at least two arguments.
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_7k3gmnl\main.py", line 1, in <module>
+    a = list(map(input().split()))
+TypeError: map() must have at least two arguments.
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t6p2g9xf\main.py", line 1, in <module>
+    a = list(map(input().split()))
+TypeError: map() must have at least two arguments.
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-onkxzhro\main.py", line 1, in <module>
+    a = list(map(input().split()))
+TypeError: map() must have at least two arguments.

@@ -1,0 +1,5 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nnnnf3yk\main.py", line 5, in <module>
+    kq.append(n[i])
+IndexError: list index out of range

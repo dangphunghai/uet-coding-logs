@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cgg1sc6a\main.py", line 4, in <module>
+    ds[i] = ds[i].get(i,0) + 1
+AttributeError: 'int' object has no attribute 'get'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-q_q0glg9\main.py", line 4, in <module>
+    ds[i] = ds[i].get(i,0) + 1
+AttributeError: 'int' object has no attribute 'get'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bu_xu0fy\main.py", line 4, in <module>
+    ds[i] = ds[i].get(i,0) + 1
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_xb05m_j\main.py", line 4, in <module>
+    ds[i] = ds[i].get(i,0) + 1
+AttributeError: 'int' object has no attribute 'get'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-s0od1578\main.py", line 4, in <module>
+    ds[i] = ds[i].get(i,0) + 1
+IndexError: list index out of range

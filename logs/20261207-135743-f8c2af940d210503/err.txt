@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mdd7mk8v\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mdd7mk8v\main.py", line 2, in index_of_k
+    if k not in len(arr):
+TypeError: argument of type 'int' is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6uo7112i\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6uo7112i\main.py", line 2, in index_of_k
+    if k not in len(arr):
+TypeError: argument of type 'int' is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hwi21kdq\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hwi21kdq\main.py", line 2, in index_of_k
+    if k not in len(arr):
+TypeError: argument of type 'int' is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8s14y307\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8s14y307\main.py", line 2, in index_of_k
+    if k not in len(arr):
+TypeError: argument of type 'int' is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-18azjzvp\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-18azjzvp\main.py", line 2, in index_of_k
+    if k not in len(arr):
+TypeError: argument of type 'int' is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jsk2ncxf\main.py", line 13, in <module>
+    print (index_of_k(arr, k))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jsk2ncxf\main.py", line 2, in index_of_k
+    if k not in len(arr):
+TypeError: argument of type 'int' is not iterable

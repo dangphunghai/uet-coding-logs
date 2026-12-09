@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-g2wup8m4\main.py", line 3
+    for 1 in ds:
+        ^
+SyntaxError: cannot assign to literal
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mqtlvgoz\main.py", line 3
+    for 1 in ds:
+        ^
+SyntaxError: cannot assign to literal
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rsxix_gd\main.py", line 3
+    for 1 in ds:
+        ^
+SyntaxError: cannot assign to literal
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1m4u0vb6\main.py", line 3
+    for 1 in ds:
+        ^
+SyntaxError: cannot assign to literal
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-237r4v_e\main.py", line 3
+    for 1 in ds:
+        ^
+SyntaxError: cannot assign to literal

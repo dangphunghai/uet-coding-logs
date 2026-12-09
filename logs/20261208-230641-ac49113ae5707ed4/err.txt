@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-of6kye49\main.py", line 3
+    kq = tuple[]
+               ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-idy7o6qq\main.py", line 3
+    kq = tuple[]
+               ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ymeubi3w\main.py", line 3
+    kq = tuple[]
+               ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-xno435cy\main.py", line 3
+    kq = tuple[]
+               ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2x3j00bg\main.py", line 3
+    kq = tuple[]
+               ^
+SyntaxError: invalid syntax

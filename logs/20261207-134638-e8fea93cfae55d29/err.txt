@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-unikbtcs\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bnir_i_n\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u21las1q\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ohtm0fq8\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ywum4dkp\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o550azn6\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1r1_6xhf\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ai1m46b3\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zrl5mdsr\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jn9xerjl\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-k7jq6lvy\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7uhhk0fy\main.py", line 4
+    if __name__ ==  "__main__":
+    ^
+IndentationError: expected an indented block

@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cki0dg4d\main.py", line 6, in <module>
+    kq.append(a[i])
+AttributeError: 'tuple' object has no attribute 'append'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r6ep_z9q\main.py", line 6, in <module>
+    kq.append(a[i])
+AttributeError: 'tuple' object has no attribute 'append'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jccwhtl1\main.py", line 6, in <module>
+    kq.append(a[i])
+AttributeError: 'tuple' object has no attribute 'append'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jggyvqhl\main.py", line 6, in <module>
+    kq.append(a[i])
+AttributeError: 'tuple' object has no attribute 'append'

@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3cg_09s5\main.py", line 7, in <module>
+    d[key] = d[value]
+KeyError: '1'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2rawakz4\main.py", line 7, in <module>
+    d[key] = d[value]
+KeyError: '10'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-36xfco6p\main.py", line 7, in <module>
+    d[key] = d[value]
+KeyError: '1'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rod0dr3q\main.py", line 7, in <module>
+    d[key] = d[value]
+KeyError: 'v'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pl_yxros\main.py", line 7, in <module>
+    d[key] = d[value]
+KeyError: 'Alice'
