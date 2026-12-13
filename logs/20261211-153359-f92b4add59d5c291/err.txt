@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m90x97h9\main.py", line 5
+    if i in ds2 and (not in chung):
+                         ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d546s9bd\main.py", line 5
+    if i in ds2 and (not in chung):
+                         ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9umgeciy\main.py", line 5
+    if i in ds2 and (not in chung):
+                         ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lj5jyu0l\main.py", line 5
+    if i in ds2 and (not in chung):
+                         ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-85arbtvv\main.py", line 5
+    if i in ds2 and (not in chung):
+                         ^
+SyntaxError: invalid syntax

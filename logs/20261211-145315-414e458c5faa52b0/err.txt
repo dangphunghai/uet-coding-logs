@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9tvwwqhr\main.py", line 1, in <module>
+    ds = list(map(int,input().slpit()))
+AttributeError: 'str' object has no attribute 'slpit'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vr1isu6g\main.py", line 1, in <module>
+    ds = list(map(int,input().slpit()))
+AttributeError: 'str' object has no attribute 'slpit'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2q70qhtm\main.py", line 1, in <module>
+    ds = list(map(int,input().slpit()))
+AttributeError: 'str' object has no attribute 'slpit'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pn7l7v4o\main.py", line 1, in <module>
+    ds = list(map(int,input().slpit()))
+AttributeError: 'str' object has no attribute 'slpit'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d4upyi77\main.py", line 1, in <module>
+    ds = list(map(int,input().slpit()))
+AttributeError: 'str' object has no attribute 'slpit'

@@ -1,0 +1,15 @@
+n = int(input())
+D = {}
+for i in range(n):
+  key, value = input().split()
+k = int(input())
+R = {}
+for key, value in D.items():
+  if value > k:
+    R[key] = value
+if len(R) == 0:
+  print("EMPTY")
+else:
+  print(key,R[key])
+    
+

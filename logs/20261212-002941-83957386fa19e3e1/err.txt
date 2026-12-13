@@ -1,0 +1,10 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8oplrcbz\main.py", line 5, in <module>
+    if int(value) > k:
+NameError: name 'value' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-s6u0gbsh\main.py", line 5, in <module>
+    if int(value) > k:
+NameError: name 'value' is not defined

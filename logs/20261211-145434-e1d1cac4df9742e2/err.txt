@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0ou5_b0b\main.py", line 5, in <module>
+    tong = tong + ds[i]
+TypeError: 'map' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sb3n8aii\main.py", line 5, in <module>
+    tong = tong + ds[i]
+TypeError: 'map' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yhozmufs\main.py", line 5, in <module>
+    tong = tong + ds[i]
+TypeError: 'map' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6a_wwj4j\main.py", line 5, in <module>
+    tong = tong + ds[i]
+TypeError: 'map' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tgeg2tp2\main.py", line 5, in <module>
+    tong = tong + ds[i]
+TypeError: 'map' object is not subscriptable

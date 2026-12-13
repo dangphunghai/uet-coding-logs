@@ -1,0 +1,10 @@
+ds = input().split()
+k = int(input())
+kq = {}
+for i in range(0,len(ds),2):
+  key = ds[i]
+  value = ds[i+1]
+  if value > k:
+    kq[key].append(value)
+print(kq)
+  

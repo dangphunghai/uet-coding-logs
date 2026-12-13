@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-84xqnv_l\main.py", line 8, in <module>
+    kq[key].append(value)
+KeyError: 'math'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-advnsv57\main.py", line 8, in <module>
+    kq[key].append(value)
+KeyError: 'apple'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-h8rg0_z5\main.py", line 8, in <module>
+    kq[key].append(value)
+KeyError: 'blue'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1b_k72tf\main.py", line 8, in <module>
+    kq[key].append(value)
+KeyError: 'x'
