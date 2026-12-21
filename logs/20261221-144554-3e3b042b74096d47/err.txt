@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9mbutz14\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-37kk6fpk\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o53augrp\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r3to4jbv\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6vq1jo27\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dafjs7v8\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pdugzs_o\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tadlxli5\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dtaf4qib\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sb5_0dyj\main.py", line 9
+    print("YES)
+               ^
+SyntaxError: EOL while scanning string literal

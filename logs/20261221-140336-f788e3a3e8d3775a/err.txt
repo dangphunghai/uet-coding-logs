@@ -1,0 +1,75 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-395llsa7\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p0t8a982\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-oh5s4vlg\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kri92o1s\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dtzyu2vw\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vqmem90i\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7kndrvxi\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m8dgxg6m\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4y0hz72n\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9xwhy_gg\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #11 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hrnuoy24\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #12 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-mrtl4o7a\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #13 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c34lx4o_\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #14 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dwayqe_r\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax
+=== #15 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-v_uwyjs_\main.py", line 2
+    sont = True:
+               ^
+SyntaxError: invalid syntax

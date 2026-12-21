@@ -1,0 +1,28 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sjhhihek\main.py", line 7
+    a, b = input().split()
+IndentationError: expected an indented block
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_gcf_lm9\main.py", line 7
+    a, b = input().split()
+IndentationError: expected an indented block
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-urgekbsd\main.py", line 7
+    a, b = input().split()
+IndentationError: expected an indented block
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gk3pk0wo\main.py", line 7
+    a, b = input().split()
+IndentationError: expected an indented block
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ysabigjq\main.py", line 7
+    a, b = input().split()
+IndentationError: expected an indented block
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ijc1x6je\main.py", line 7
+    a, b = input().split()
+IndentationError: expected an indented block
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pwnxexqz\main.py", line 7
+    a, b = input().split()
+IndentationError: expected an indented block
