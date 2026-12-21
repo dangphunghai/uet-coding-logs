@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jih6sa05\main.py", line 10, in <module>
+    print(max(kq))
+ValueError: max() arg is an empty sequence
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-v_29gxx4\main.py", line 10, in <module>
+    print(max(kq))
+ValueError: max() arg is an empty sequence
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-x8_vay2f\main.py", line 10, in <module>
+    print(max(kq))
+ValueError: max() arg is an empty sequence
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-2pa07o54\main.py", line 10, in <module>
+    print(max(kq))
+ValueError: max() arg is an empty sequence
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-b5w25c2o\main.py", line 10, in <module>
+    print(max(kq))
+ValueError: max() arg is an empty sequence

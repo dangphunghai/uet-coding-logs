@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e8kq7h50\main.py", line 9
+    print(count_occurrences(arr: list, x: int))
+                               ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qp0rqe7a\main.py", line 9
+    print(count_occurrences(arr: list, x: int))
+                               ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gn1z50mo\main.py", line 9
+    print(count_occurrences(arr: list, x: int))
+                               ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fm0i1i18\main.py", line 9
+    print(count_occurrences(arr: list, x: int))
+                               ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f398l0ra\main.py", line 9
+    print(count_occurrences(arr: list, x: int))
+                               ^
+SyntaxError: invalid syntax

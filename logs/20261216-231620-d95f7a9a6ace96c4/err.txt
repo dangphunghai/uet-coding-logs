@@ -1,0 +1,40 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-m38skgbd\main.py", line 1, in <module>
+    chuoi = eval(input())
+  File "<string>", line 1
+    There's a fire that burns inside.
+                                    ^
+SyntaxError: EOL while scanning string literal
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zdxl209u\main.py", line 1, in <module>
+    chuoi = eval(input())
+  File "<string>", line 1
+    It's an instinct that never lies. The target's tattooed between our eyes.
+      ^
+SyntaxError: invalid syntax
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_prqs17s\main.py", line 1, in <module>
+    chuoi = eval(input())
+  File "<string>", line 1
+    Everyone's watching through your eyes. There's only two options. Win or die, win or die. Win or die, die, die, die, die.
+            ^
+SyntaxError: invalid syntax
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-whmxjfpp\main.py", line 1, in <module>
+    chuoi = eval(input())
+  File "<string>", line 1
+    It went from a spark to an open flame. Now destiny's calling out your name. So reply, so reply.
+       ^
+SyntaxError: invalid syntax
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ri4376gx\main.py", line 1, in <module>
+    chuoi = eval(input())
+  File "<string>", line 1
+    And ignite. Ignite. Ignite. Ignite.
+        ^
+SyntaxError: invalid syntax

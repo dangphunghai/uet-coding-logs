@@ -1,0 +1,5 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-orgcieip\main.py", line 10, in <module>
+    print(max(kq))
+ValueError: max() arg is an empty sequence

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c54va9ce\main.py", line 8
+    return (kq,end=" ")
+                  ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7l76qyc0\main.py", line 8
+    return (kq,end=" ")
+                  ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-oth6ztv5\main.py", line 8
+    return (kq,end=" ")
+                  ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_cyep_pw\main.py", line 8
+    return (kq,end=" ")
+                  ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-784f7y7w\main.py", line 8
+    return (kq,end=" ")
+                  ^
+SyntaxError: invalid syntax

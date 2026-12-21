@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tjtm69cm\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[10,'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fxhijzpm\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[0,'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-pyg9c3zv\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[7,'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qv37_1_l\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-klr1s5xi\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8tq28tx7\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[10,'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c244pmtv\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[0,'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-31wce2tk\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[7,'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zio3d_me\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ch9i7t0d\main.py", line 1, in <module>
+    ds = list(map(int,input().split()))
+ValueError: invalid literal for int() with base 10: '[1,'

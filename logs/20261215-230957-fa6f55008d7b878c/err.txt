@@ -1,0 +1,21 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fneia9no\main.py", line 13, in <module>
+    print(binary_search(arr, 0, len(arr)-1, target))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fneia9no\main.py", line 9, in binary_search
+    return i
+NameError: name 'i' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u958iaxm\main.py", line 13, in <module>
+    print(binary_search(arr, 0, len(arr)-1, target))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u958iaxm\main.py", line 9, in binary_search
+    return i
+NameError: name 'i' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8n9pki8r\main.py", line 13, in <module>
+    print(binary_search(arr, 0, len(arr)-1, target))
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8n9pki8r\main.py", line 9, in binary_search
+    return i
+NameError: name 'i' is not defined

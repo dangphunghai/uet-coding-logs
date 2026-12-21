@@ -1,0 +1,17 @@
+def binary_search(arr, left, right, target):
+  left = 0
+  right = len(arr) - 1
+  for i in range (len(arr)-1):
+    tb = (left + right) // 2
+    if target > tb:
+      left = tb + 1
+    elif target < tb:
+      right = tb -1
+    elif target == tb:
+      return i
+  return -1
+      
+    
+  
+arr = list(map(int,input().split()))
+target = int(input())
